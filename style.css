@@ -1,0 +1,261 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.top {
+  height: 70vh;
+  
+  background-image:
+    url("Image.png");
+    
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px 50px;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: rgb(255, 179, 39);
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.login-btn {
+  background-color: rgb(255, 179, 39);
+  color: black;
+  border: none;
+  padding: 15px 60px;
+  border-radius: 50px;
+  cursor: pointer;
+
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.top-content {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.top-title {
+  font-size: 42px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.top-sub {
+  font-size: 18px;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+
+.cta-btn {
+  background-color: rgb(255, 179, 39);
+  color: black;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 18px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Section Mid*/
+
+.mid {
+
+    background-color: #0d0d0d;
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 30px; 
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* Card */
+.feature-card {
+    width: 100%;
+    max-width: 280px; 
+    padding: 30px 20px;
+    background-color: #1a1a1a; 
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Icon Placeholder Styling */
+.icon-placeholder {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+
+    color: rgb(255, 179, 39); 
+    background-color: rgba(255, 179, 39, 0.1);
+}
+
+/
+/* Card Text Styling */
+.card-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.card-subtitle {
+    font-size: 0.9em;
+    color: #aaa;
+    line-height: 1.4;
+    min-height: 40px; 
+}
+
+/* Media Query for Responsiveness */
+@media (max-width: 768px) {
+    .mid {
+        padding: 50px 20px;
+    }
+    .feature-card {
+        /* On medium screens, show two cards per row */
+        max-width: 45%; 
+    }
+}
+
+@media (max-width: 500px) {
+    .feature-card {
+        /* On small screens, show one card per row */
+        max-width: 100%; 
+    }
+}
+
+.new-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 50px;
+  background-color: #ffcc00;
+  color: black;
+}
+
+.left-content {
+  max-width: 35%;
+}
+
+.new-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.new-sub {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.discover-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 50px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.discover-btn:hover {
+  opacity: 0.8;
+}
+
+/* Posters */
+.right-posters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+
+  justify-content: center;   /*posisi grid di tengah */
+  justify-items: center;     /*setiap poster di tengah */
+
+  max-width: 55%;
+  margin: 0 auto;            /*blok grid ikut ke tengah */
+}
+
+.poster {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .new-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left-content {
+    max-width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .right-posters {
+    max-width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .poster {
+    height: 160px;
+  }
+  .right-posters {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Footer */
+.footer {
+  background-color: #111;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+}
